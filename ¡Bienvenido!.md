@@ -1,1 +1,0 @@
-En este repositorio gestionamos nuestros [meetups](https://www.meetup.com/es-ES/mozillaperu/events/) y podrás estar al tanto de nuestras reuniones futuras, e inscribirte en ellas.
