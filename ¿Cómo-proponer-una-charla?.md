@@ -1,8 +1,8 @@
 Para ser parte de nuestros meetups como speaker, realiza éstos pasos:
 
-1. [Abre un issue](https://github.com/mozillaperu/meetups/issues/new/choose) y completa la plantilla con los detalles de tu charla.
+1. [Abre un issue](https://github.com/mozillaperu/meetups/issues/new?template=tema-para-charla.md) y completa la plantilla con los detalles de tu charla.
 2. Espera que se inicie una conversación sobre tu propuesta y opcionalmente haz cambios a tu propuesta original.
-3. Al termino de la fecha limite para presentar propuestas, se realizará una votación utilizando github reactions, para ello agregaremos cada charla elegible en este issue a manera de comentario, las charlas con mayor cantidad de reacciones positivas serán las elegidas para el siguiente meetup.
+
 
 Puedes encontrar una lista de temas que podrían resultar interesantes en la plantilla del issue para charlas y también en la lista de charlas que están registradas [aquí](https://github.com/mozillaperu/meetups/labels/idea). 
 
